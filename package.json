@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "start:dev": "concurrently \"tsc --watch\" \"node --watch dist/main.js\""
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "concurrently": "^10.0.3"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
